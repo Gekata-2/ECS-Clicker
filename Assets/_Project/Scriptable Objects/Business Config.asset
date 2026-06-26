@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e52eb6b6606468baf74d33f0ccd661e, type: 3}
+  m_Name: Business Config
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.Configs.BusinessesConfig
+  <Configs>k__BackingField:
+  - <ProfitCooldown>k__BackingField: 3
+    <BaseCost>k__BackingField: 3
+    <BaseProfit>k__BackingField: 3
+    <FirstUpgrade>k__BackingField:
+      <Price>k__BackingField: 50
+      <ProfitMultiplier>k__BackingField: 50
+    <SecondUpgrade>k__BackingField:
+      <Price>k__BackingField: 400
+      <ProfitMultiplier>k__BackingField: 100
+  - <ProfitCooldown>k__BackingField: 6
+    <BaseCost>k__BackingField: 40
+    <BaseProfit>k__BackingField: 40
+    <FirstUpgrade>k__BackingField:
+      <Price>k__BackingField: 1200
+      <ProfitMultiplier>k__BackingField: 100
+    <SecondUpgrade>k__BackingField:
+      <Price>k__BackingField: 4000
+      <ProfitMultiplier>k__BackingField: 200
+  - <ProfitCooldown>k__BackingField: 10
+    <BaseCost>k__BackingField: 200
+    <BaseProfit>k__BackingField: 200
+    <FirstUpgrade>k__BackingField:
+      <Price>k__BackingField: 6000
+      <ProfitMultiplier>k__BackingField: 100
+    <SecondUpgrade>k__BackingField:
+      <Price>k__BackingField: 20000
+      <ProfitMultiplier>k__BackingField: 150
+  - <ProfitCooldown>k__BackingField: 17
+    <BaseCost>k__BackingField: 1000
+    <BaseProfit>k__BackingField: 1000
+    <FirstUpgrade>k__BackingField:
+      <Price>k__BackingField: 15000
+      <ProfitMultiplier>k__BackingField: 100
+    <SecondUpgrade>k__BackingField:
+      <Price>k__BackingField: 50000
+      <ProfitMultiplier>k__BackingField: 200
+  - <ProfitCooldown>k__BackingField: 30
+    <BaseCost>k__BackingField: 5000
+    <BaseProfit>k__BackingField: 5000
+    <FirstUpgrade>k__BackingField:
+      <Price>k__BackingField: 100000
+      <ProfitMultiplier>k__BackingField: 200
+    <SecondUpgrade>k__BackingField:
+      <Price>k__BackingField: 500000
+      <ProfitMultiplier>k__BackingField: 400
